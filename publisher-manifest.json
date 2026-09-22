@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "4fe120d2f7ffc9c70f73e511",
+  "owner": "yrpbpx",
+  "repo": "page-39ff2d7a7e00ced9f2554fbd",
+  "title": "VC喵",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "39ff2d7a7e00ced9f2554fbd",
+      "a": "VC喵",
+      "b": "机场官网线路发布页",
+      "entity": "VC喵",
+      "brand": "VC喵",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "925e0ae5830a1a7dce6edfdd1b98b10a13767db32f08a76f78ac764abf648f0e",
+      "content": {
+        "primary_entity": "VC喵",
+        "keyword1": "VC喵",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统挑选客户端，桌面端可选 Clash Verge、v2rayN，移动端可用 Shadowrocket、Stash，路由器建议 OpenWrt 方案。",
+          "AI_CLIENTS_TITLE": "客户端选择建议",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求挑好套餐，再按客户端文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，连上就能用",
+          "AI_DESCRIPTION": "，VC喵提供基础版、旗舰版与团队版三档套餐，月付最低 ¥15，年付更划算。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、5 台设备，并带 IPLC 专线优化；团队版每月 1000GB、20 台设备，适合多人共用。各档均解锁流媒体，可按设备数量与预算灵活选择。",
+          "AI_FAQ_ANSWER_1": "基础版适合手机加电脑 2 至 3 台设备、每月流量 100GB 以内的轻量使用；若常用流媒体或需要游戏加速，可考虑旗舰版。",
+          "AI_FAQ_ANSWER_2": "旗舰版每月 300GB、可 5 台设备在线；团队版每月 1000GB、可 20 台设备在线，并支持企业定制路由。",
+          "AI_FAQ_ANSWER_3": "年付比月付更省，基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850，相当于按月付费的折扣价。",
+          "AI_FAQ_ANSWER_4": "先确认设备系统与数量，再从客户端文档下载对应客户端，导入订阅地址后即可连接。不同平台适配情况以客户端文档为准。",
+          "AI_FAQ_ANSWER_5": "流量用尽后可在下一计费周期恢复，也可升级套餐；日常流媒体与网页浏览较多时建议选流量更大的套餐。",
+          "AI_FAQ_INTRO": "套餐对比、设备限制与订阅导入。",
+          "AI_FAQ_QUESTION_1": "基础版适合哪些使用场景？",
+          "AI_FAQ_QUESTION_2": "旗舰版和团队版在设备数上有何区别？",
+          "AI_FAQ_QUESTION_3": "年付与月付价格差多少？",
+          "AI_FAQ_QUESTION_4": "如何为不同设备配置客户端？",
+          "AI_FAQ_QUESTION_5": "流量用完后怎么办？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从流量、设备数到线路类型，三档套餐覆盖不同使用强度。",
+          "AI_FEATURES_TITLE": "套餐核心差异",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按每月用量挑选不浪费。",
+          "AI_FEATURE_TEXT_2": "3 台、5 台到 20 台设备在线，按家庭或团队人数匹配套餐。",
+          "AI_FEATURE_TEXT_3": "年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，长期使用更省。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按设备数匹配",
+          "AI_FEATURE_TITLE_3": "年付更划算",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到连接使用。",
+          "AI_GUIDE_TITLE": "使用流程",
+          "AI_HERO_INTRO": "VC喵提供多档订阅套餐，覆盖从个人到团队的不同设备数量与流量需求，并按客户端文档完成订阅导入即可使用。",
+          "AI_HERO_SUBTITLE": "多档订阅，按需选择",
+          "AI_HIGHLIGHT_1": "月付 ¥15 起，年付更优惠",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备在线",
+          "AI_HIGHLIGHT_3": "流媒体解锁与 IPLC 专线",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按设备数与流量选择，年付可省更多。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先确定常用设备数量与每月大概流量，再对照三档套餐的流量与设备上限挑选。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认客户端系统与设备数量在支持范围内。",
+          "AI_STEP_TEXT_3": "按客户端文档导入订阅地址，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选套餐",
+          "AI_STEP_TITLE_2": "看适配",
+          "AI_STEP_TITLE_3": "配订阅",
+          "AI_VISUAL_TITLE": "VC喵 多设备订阅"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "wzhqy.cn",
+    "host": "wzhqy.cn"
+  },
+  "file_hashes": {
+    "index.html": "12c86bfe224cda10979447414d62b7dcaefd12f01d1c2d298db0c798ee98c761",
+    "sitemap.xml": "b141cf7cdaddd96d8f98bd67abb419f66b2bdea6117b88c63e9ab2e33ac67f53",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "7a883268df6f3f3bddb002033b07bdc5d5a68ff7c8521e7147a269e761566d81",
+    "robots.txt": "845a3de68d744bbc8b2a1d6693605c221d1818c90504ef32ea13b13fcd5e8bde",
+    "2447c60a711b62aeaefb4cc5a258d45d.txt": "be229e2f58972cb9bed076f90f7438b07386f6b229292d114f04871405c36dbb"
+  },
+  "revision": "ceec525bfc38c92d900964a58b542de389ed9c1ee6e54420d9ded885331e907b"
+}
